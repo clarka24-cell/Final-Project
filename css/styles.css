@@ -147,7 +147,6 @@ main ul {
     transition: transform 0.6s;
     transform-style: preserve-3d;
 }
-}
 
 .group-card.flipped .card-inner {
     transform: rotateY(180deg);
