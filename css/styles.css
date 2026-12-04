@@ -405,7 +405,7 @@ body.title-theme footer {
     color: #ffffff;
 }
 
-/* Theme for the header of the main index page */
+/* Theme for the theme of the form page */
 body.form-theme {
     background-color: #dfbefc;
     color: #000000;
@@ -446,9 +446,6 @@ body.form-theme footer {
     color: #ffffff;
 }
 
-
-
-
 /* ===== Table styles ===== */
 
 /* Shared layout, with colors coming from each theme's variables */
@@ -486,13 +483,7 @@ body.title-theme {
     --table-stripe: #ead4fd;
     --table-border: #1d0032;
 }
-body.form-theme {
-    --table-head: #5a6491;
-    --table-head-text: #ffffff;
-    --table-row-head: #a0a9cd;
-    --table-stripe: #cdd4f0;
-    --table-border: #5a6491;
-}
+
 
 
 /* Media Query for Tablet Viewport */
