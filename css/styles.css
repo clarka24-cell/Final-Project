@@ -133,7 +133,7 @@ main ul {
 /* Layout for my photos */
 .group-card {
     width: 300px;
-    height: 300px;
+    height: auto;              
     perspective: 1000px;
     cursor: pointer;
     display: inline-block;
@@ -143,12 +143,13 @@ main ul {
 .card-inner {
     position: relative;
     width: 100%;
-    height: 100%;
+    height: 300px;             
     transition: transform 0.6s;
     transform-style: preserve-3d;
 }
+}
 
-.card.flipped .card-inner {
+.group-card.flipped .card-inner {
     transform: rotateY(180deg);
 }
 
