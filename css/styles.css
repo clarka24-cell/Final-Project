@@ -418,18 +418,18 @@ body.form-theme main h2 {
     padding-top: 0;
 }
 body.form-theme main{
-    background-color: #dfbefc; 
+    background-color: #cdd4f0; 
     color: #000000;  
     max-width: none;
     margin: 0;
     padding: 2%;
 }
 body.form-theme header {
-    background-color: #1d0032;
-    color: #c998ef;
+    background-color: #5a6491;
+    color: #000000;
 }
 body.form-theme nav {
-    background-color: #c998ef;
+    background-color: #a0a9cd;
 }
 body.form-theme nav li {
     border-top-color: #d1d1d1;
@@ -438,13 +438,16 @@ body.form-theme nav li a {
     color: #ffffff;
 }
 body.form-theme nav li a:hover {
-    background-color: #dfbefc;
+    background-color: #cdd4f0;
     color: #000000;
 }
 body.form-theme footer {
-    background-color: #1d0032;
+    background-color: #5a6491;
     color: #ffffff;
 }
+
+
+
 
 /* ===== Table styles ===== */
 
