@@ -405,6 +405,47 @@ body.title-theme footer {
     color: #ffffff;
 }
 
+/* Theme for the header of the main index page */
+body.form-theme {
+    background-color: #dfbefc;
+    color: #000000;
+}
+body.form-theme main h2 {
+    display: block;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    padding-top: 0;
+}
+body.form-theme main{
+    background-color: #dfbefc; 
+    color: #000000;  
+    max-width: none;
+    margin: 0;
+    padding: 2%;
+}
+body.form-theme header {
+    background-color: #1d0032;
+    color: #c998ef;
+}
+body.form-theme nav {
+    background-color: #c998ef;
+}
+body.form-theme nav li {
+    border-top-color: #d1d1d1;
+}
+body.form-theme nav li a {
+    color: #ffffff;
+}
+body.form-theme nav li a:hover {
+    background-color: #dfbefc;
+    color: #000000;
+}
+body.form-theme footer {
+    background-color: #1d0032;
+    color: #ffffff;
+}
+
 /* ===== Table styles ===== */
 
 /* Shared layout, with colors coming from each theme's variables */
